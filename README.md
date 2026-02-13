@@ -9,9 +9,12 @@ Plantilla base para proyectos web de **Inadaptado.cl** construida con [Astro](ht
 
 ## Inicio rápido
 
+**Repositorio:** [https://github.com/ngaitan94/astro-boillerplate-2026.git](https://github.com/ngaitan94/astro-boillerplate-2026.git)
+
 ```sh
-# Clonar o descargar el repositorio
-cd Astro-BoillerPlate-2026
+# Clonar el repositorio
+git clone https://github.com/ngaitan94/astro-boillerplate-2026.git
+cd astro-boillerplate-2026
 
 # Instalar dependencias
 npm install
